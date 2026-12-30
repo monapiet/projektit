@@ -57,7 +57,7 @@ Suurin painopisteeni oli pelin toiminnallisuuksien ja etenemislogiikan ohjelmoin
 | :---: | :---: |
 | ![Temppeli ja soihdut](./images/temppeli-soihdut.jpg) | ![Dialogi widget](./images/dialogi-widget.jpg) |
 
-*Huom: Yllä olevan dialogikuvan teksti ja koodattu toiminnallisuus on omaa käsialaani; hahmokuva ja puhekuplan visuaalinen ulkoasu ovat muilta tiimiläisiltä.*
+*Huom: Yllä olevan dialogikuvan koodattu toiminnallisuus on omaa käsialaani; hahmokuva, puhekuplan visuaalinen ulkoasu sekä puhekuplan tekstit ovat muilta tiimiläisiltä.*
 
 ![Kiviportti ja rapu yöllä](./images/viidakko-kivikaari.jpg)
 *Kiviportti yövalaistuksessa. Etualalla näkyy myös yksi pelin ravuista (tuhoutuu päälle hyppäämällä).*
