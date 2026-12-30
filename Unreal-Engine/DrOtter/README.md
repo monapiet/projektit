@@ -43,9 +43,9 @@ Suurin painopisteeni oli pelin toiminnallisuuksien ja etenemislogiikan ohjelmoin
 | ![Kylä päivällä](./images/hero-kyla-paiva.jpg) | ![Kylä yöllä](./images/kyla-yomoodi.jpg) |
 
 ### Luola (muotoiltu Blenderissä) & Porttilogiikka
-| Luolan suuaukko ja animoitu portti | Aarrehuone ja loppuratkaisun arkku |
-| :---: | :---: |
-| ![Luolan portti](./images/luola-portti.jpg) | ![Luola sisältä](./images/luola-sisalla.jpg) |
+| Luolan malli Blenderissä | Luolan suuaukko ja animoitu portti | Luola ja loppuratkaisun arkku |
+| :---: | :---: | :---: |
+| ![Luola Blenderissä](./images/luola-blender.png) | ![Luolan portti](./images/luola-portti.jpg) | ![Luola sisältä](./images/luola-sisalla.jpg) |
 
 ### Temppelialue, Soihdut & UI-widgetit
 | Temppelin portaat ja Niagara-soihdut | Dialogi- ja puhekuplawidget pelissä |
