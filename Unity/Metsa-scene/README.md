@@ -4,9 +4,22 @@
 
 > Click the image above to watch the video demo / Katso videoesittely klikkaamalla kuvaa
 
-A Unity 3D environment scene showcasing a forest landscape with cinematic cameras. / Unity 3D -ympäristöscene, jossa esitellään metsämaisemaa elokuvamaisten kamerakulmien avulla.
+## Overview / Yleiskuvaus
+A Unity 3D environment scene created as a school assignment for a game programming course. The goal was to build a forest scene from scratch on an empty terrain with a cabin at the end of a path, using the environment to tell a story. All 3D models and assets are sourced from the Unity Asset Store—my focus was on terrain sculpting, level dressing, atmosphere, and composition.
 
-## Features / Ominaisuudet
-- Forest environment and terrain / Metsäympäristö ja maasto
-- Lighting and atmosphere / Valaistus ja tunnelma
-- Cinematic camera setup / Elokuvamaiset kamerakulmat ja kamera-ajot
+Peliohjelmoinnin kurssin koulutehtävänä toteutettu Unity 3D -ympäristöscene. Tehtävänä oli rakentaa tyhjään kenttään metsämaisema, jossa polun päässä on mökki ja ympäristö kertoo tarinaa. Kaikki 3D-mallit ja assetit ovat valmiita Unity Asset Storen assetteja – oma työni keskittyi maaston rakentamiseen, kentän sisustamiseen, tunnelmaan ja sommitteluun.
+
+## What I Did / Mitä tein
+- **Terrain Sculpting / Maastonmuokkaus:** Built the terrain from scratch, sculpted subtle elevation differences, and added mountains around the edges to frame the landscape. / Rakensin maaston tyhjään kenttään, muovasin pieniä korkeuseroja ja lisäsin reunoille vuoristoa rajaamaan maisemaa.
+- **Level Dressing & Storytelling / Kentän sisustus ja tarinankerronta:** Placed and arranged Unity Asset Store assets to create a cohesive forest path leading to a cabin. / Sisustin kentän valmiilla Unity Asset Storen asseteilla luoden yhtenäisen metsämaiseman ja polun, joka johdattaa mökille.
+- **Cinematic Cameras (Extra Practice) / Elokuvamaiset kamerat (omaa harjoittelua):** As an extra challenge outside the course requirements, I practiced using Unity's cinematic cameras to capture multiple angles and shots of the scene for the showcase video. / Kurssitehtävän ulkopuolisena lisäharjoitteluna opettelin käyttämään Unityn cinematic-kameroita ja kuvasin niillä videon eri kuvakulmat ja kamera-ajot.
+
+## Project Focus / Projektin painopiste
+This project focuses strictly on environment design, composition, and camera work—no custom 3D assets, playable characters, or gameplay scripts were created.
+
+Tämä projekti keskittyy puhtaasti ympäristösuunnitteluun, sommitteluun ja kameratyöskentelyyn – scene ei sisällä itse tehtyjä 3D-assetteja, pelattavaa hahmoa tai peliskriptejä.
+
+## Tools & Assets / Työkalut ja assetit
+- Unity 3D & Terrain Tools
+- Unity Asset Store (third-party environment & prop assets)
+- Cinematic Cameras (for capturing the showcase video)
