@@ -38,7 +38,7 @@ Suurin painopisteeni oli pelin toiminnallisuuksien ja etenemislogiikan ohjelmoin
 ## 📸 Kuvia pelimaailmasta & mekaniikoista
 
 ### Päivä vs. Yömoodi (Post Process Volume)
-| Kylä päivävalaistuksessa | Kylän juhlat yömoodissa (aktivoituu koodilla) |
+| Kylä päivävalaistuksessa | Kylän juhlat yömoodissa (aktivoituu kun juhlaesineet on kerätty pelissä) |
 | :---: | :---: |
 | ![Kylä päivällä](./images/hero-kyla-paiva.jpg) | ![Kylä yöllä](./images/kyla-yomoodi.jpg) |
 
