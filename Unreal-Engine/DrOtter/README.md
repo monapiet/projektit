@@ -38,7 +38,7 @@ Suurin painopisteeni oli pelin toiminnallisuuksien ja etenemislogiikan ohjelmoin
 ## 📸 Kuvia pelimaailmasta & mekaniikoista
 
 ### Päivä vs. Yömoodi (Post Process Volume)
-| Kylä päivävalaistuksessa | Kylän juhlat yömoodissa (aktivoituu kun juhlaesineet on kerätty pelissä) |
+| Kylä päivävalaistuksessa | Kylän juhlat yömoodissa (aktivoituu kun juhlaesineet on kerätty) |
 | :---: | :---: |
 | ![Kylä päivällä](./images/hero-kyla-paiva.jpg) | ![Kylä yöllä](./images/kyla-yomoodi.jpg) |
 
@@ -46,6 +46,11 @@ Suurin painopisteeni oli pelin toiminnallisuuksien ja etenemislogiikan ohjelmoin
 | Luolan malli Blenderissä | Luolan suuaukko ja animoitu portti | Luola ja loppuratkaisun arkku |
 | :---: | :---: | :---: |
 | ![Luola Blenderissä](./images/luola-blender.png) | ![Luolan portti](./images/luola-portti.jpg) | ![Luola sisältä](./images/luola-sisalla.jpg) |
+
+### Vuoristo, Liikkuva taso & Neuvonantajakilpikonna
+| Vuoristoalueen liikkuva taso | Neuvonantajakilpikonna ja timanttitehtävä |
+| :---: | :---: |
+| ![Vuoristo ja liikkuva taso](./images/vuoristo-liikkuva-taso.jpg) | ![Neuvonantajakilpikonna vuoristossa](./images/neuvon-antaja-vuoristossa.jpg) |
 
 ### Temppelialue, Soihdut & UI-widgetit
 | Temppelin portaat ja Niagara-soihdut | Dialogi- ja puhekuplawidget pelissä |
@@ -58,5 +63,3 @@ Suurin painopisteeni oli pelin toiminnallisuuksien ja etenemislogiikan ohjelmoin
 *Kiviportti yövalaistuksessa. Etualalla näkyy myös yksi pelin ravuista (tuhoutuu päälle hyppäämällä).*
 
 ---
-
-*Huomio visuaalisesta sisällöstä: UI-grafiikat (esim. kartta ja puhekuplien ulkoasu) ovat muiden tiimiläisten käsialaa. Maailman sommittelussa hyödynsin valmisassetteja (Fab) keskittyen itse kenttäsuunnitteluun, valaistukseen, tunnelman luomiseen ja ohjelmointiin. Luolan muotoilun tein itse Blenderissä.*
