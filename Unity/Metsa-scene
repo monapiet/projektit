@@ -1,0 +1,13 @@
+# Metsä-scene / Forest Environment
+
+## Video Demo / Videoesittely
+[Katso video YouTubessa / Watch on YouTube](https://youtu.be/tk5Q6avbjCo)
+
+A Unity 3D environment scene showcasing a forest landscape with cinematic cameras. / Unity 3D -ympäristöscene, jossa esitellään metsämaisemaa elokuvamaisten kamerakulmien avulla.
+
+![Metsä-scene overview](images/scene-view.png)
+
+## Features / Ominaisuudet
+- Forest environment and terrain / Metsäympäristö ja maasto
+- Lighting and atmosphere / Valaistus ja tunnelma
+- Cinematic camera setup / Elokuvamaiset kamerakulmat ja kamera-ajot
