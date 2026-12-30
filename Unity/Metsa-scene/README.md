@@ -23,3 +23,17 @@ This project focuses strictly on environment design, composition, and camera wor
 - Unity 3D & Terrain Tools
 - Unity Asset Store (kolmannen osapuolen ympäristö- ja sisustusassetit / third-party environment & prop assets)
 - Cinematic Cameras (esittelyvideon kuvaamiseen / for capturing the showcase video)
+
+## Kuvakaappaukset / Screenshots
+
+**Yleiskuva maastosta, hautausmaasta ja mökistä / Terrain, Graveyard & Cabin Overview:**
+![Scene view](images/scene-view.png)
+
+**Polun mutka, leiripaikka ja kamerarata / Path Bend, Camp & Camera Track:**
+![Leiri view](images/leiri-view.png)
+
+**KameraTimeline (maaston kamera-ajot) / Ground Camera Timeline:**
+![KameraTimeline](images/kamera-timeline.png)
+
+**IlmaKuvaTimeline (ilmakuvaus) / Aerial Camera Timeline:**
+![IlmaKuvaTimeline](images/ilmakuvat-timeline.png)
