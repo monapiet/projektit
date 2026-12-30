@@ -1,4 +1,5 @@
 ![](banneri.jpeg)
+*Image from **Dr. Otter: Legend of Stoneheart** (programmer & visual world builder) / Kuva **Dr. Otter: Legend of Stoneheart** -pelistä (koodari & visuaalisen maailman rakentaja).*
 
 ## Overview / Yleiskuva
 
