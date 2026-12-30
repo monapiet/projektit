@@ -1,4 +1,4 @@
-# My Programming Projects / Ohjelmointiprojektit
+![](banneri.jpeg)
 
 ## Overview / Yleiskuva
 
